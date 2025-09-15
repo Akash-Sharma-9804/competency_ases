@@ -72,13 +72,13 @@ const CreateTest = () => {
             <option key={s} value={s}>{s}</option>
           ))}
         </select>
-        <textarea
+        {/* <textarea
           name="description"
           value={form.description}
           onChange={handleChange}
           placeholder="Job Description (optional)"
           className="w-full border px-3 py-2 rounded"
-        />
+        /> */}
         <input
           type="number"
           name="duration"

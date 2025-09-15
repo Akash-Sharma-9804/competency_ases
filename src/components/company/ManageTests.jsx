@@ -499,7 +499,7 @@ useEffect(() => {
             </select>
 
             {/* Job Description */}
-            <label className="text-sm font-medium text-gray-600">
+            {/* <label className="text-sm font-medium text-gray-600">
               Job Description
             </label>
             <textarea
@@ -509,7 +509,7 @@ useEffect(() => {
               placeholder="Enter job description"
               rows={3}
               className="w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:ring-1 focus:ring-indigo-500 focus:border-indigo-500 outline-none"
-            />
+            /> */}
 
             {/* Duration */}
             <label className="text-sm font-medium text-gray-600">
@@ -668,11 +668,11 @@ useEffect(() => {
                   "Generate AI Questions"
                 )}
               </button>
-              <button
+              {/* <button
                 onClick={() => setQuestions([...questions, ""])}
                 className="flex-1 px-4 py-2 cursor-pointer bg-gray-100 text-gray-700 text-sm rounded-md hover:bg-gray-200 transition-colors">
                 Add Question
-              </button>
+              </button> */}
             </div>
           </div>
 

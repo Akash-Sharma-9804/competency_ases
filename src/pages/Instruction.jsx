@@ -133,7 +133,7 @@ const Instruction = () => {
             </Link>
    
             <Link
-              to={agreed ? "/screen-check" : "#"}
+              to={agreed ? "/exam" : "#"}
               onClick={(e) => {
                 if (!agreed) {
                   e.preventDefault();
